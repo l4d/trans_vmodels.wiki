@@ -23,9 +23,9 @@
 
 2. Extract **trans_vmodels_50.vpk** to your addons folder:
 
-	 **x64** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead\addons
+	 **x32** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead\addons
 	 
-	 **x32** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead\addons
+	 **x64** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead\addons
 
 3. You will now need to modify your existing pak01_dir.vpk with Notepad++. Use ctrl+g to jump to the line number I list below and modify it with the text below(save the file after you complete the edits):
 
