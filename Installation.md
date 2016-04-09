@@ -6,15 +6,15 @@
 
 2. Extract **trans_vmodels_50.vpk** to your addons folder:
 
-	 **x64** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead\addons
+	 **x32** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead\addons
 	 
-	 **x32** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead\addons
+	 **x64** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead\addons
 	 
 3.  Extract **pak01_dir.vpk** to your left 4 dead folder and click yes to overwrite:
 
-	 **x64** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead
+	 **x32** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead
 	 
-	 **x32** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead
+	 **x64** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead
 	 
 ----------
 **If you have a mod installed that modifies the pak01_dir.vpk, follow these steps:**
