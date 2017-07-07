@@ -6,15 +6,11 @@
 
 2. Extract **trans_vmodels_50.vpk** to your addons folder:
 
-	 **x32** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead\addons
-	 
-	 **x64** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead\addons
+	 C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead\addons
 	 
 3.  Extract **pak01_dir.vpk** to your left 4 dead folder and click yes to overwrite:
 
-	 **x32** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead
-	 
-	 **x64** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead
+	 C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead
 	 
 ----------
 **If you have a mod installed that modifies the pak01_dir.vpk, follow these steps:**
@@ -23,9 +19,7 @@
 
 2. Extract **trans_vmodels_50.vpk** to your addons folder:
 
-	 **x32** C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead\addons
-	 
-	 **x64** C:\Program Files\Steam\steamapps\common\left 4 dead\left 4 dead\addons
+	 C:\Program Files (x86)\Steam\steamapps\common\left 4 dead\left 4 dead\addons
 
 3. You will now need to modify your existing pak01_dir.vpk with Notepad++. Use ctrl+g to jump to the line number I list below and modify it with the text below(save the file after you complete the edits):
 
